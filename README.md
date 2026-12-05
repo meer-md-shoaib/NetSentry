@@ -15,8 +15,8 @@
 
 ## 👥 Lead Architects & Contributors
 
-- **Meer Mohammed Shoaib** ([@meer-md-shoaib](https://github.com/meer-md-shoaib)) — Co-Lead Architect (Spatial Graph Reduction, WebGL Universe, Indic Phonetics)
-- **Allan Maaz** ([@allanmaaz](https://github.com/allanmaaz)) — Co-Lead Architect (FastAPI Backend, Random Forest Pipeline, Cloudflare Infrastructure)
+- **Meer Mohammed Shoaib** ([@meer-md-shoaib](https://github.com/meer-md-shoaib)) — Co-Lead Architect (Spatial Graph Reduction, WebGL Universe, Indic Phonetics) (Team Lead hehe)
+- **Allan Maaz** ([@allanmaaz](https://github.com/allanmaaz)) — Co-Lead Architect (FastAPI Backend, Random Forest Pipeline, Cloudflare Infrastructure) (Team co-op hehe)
 
 ---
 
